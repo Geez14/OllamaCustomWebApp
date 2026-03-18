@@ -1,0 +1,5 @@
+FROM gemma3:4b-it-qat
+# Limit context to save RAM (Crucial for 3.5GB limit)
+PARAMETER num_ctx 2048
+# System prompt to focus on accuracy
+SYSTEM "You are a precise vision assistant. Analyze images accurately and concisely."
